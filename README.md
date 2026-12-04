@@ -17,10 +17,10 @@ This repository documents my learning and practical exploration of digital syste
 |---|---|---|
 | 1 | FIFO | First-In First-Out memory architecture |
 | 2 | Asynchronous FIFO | FIFO design with independent read and write clock domains |
-| 3 | Sequence Detector | Sequential circuit design using FSM |
+| 3 | Sequence Detector | Sequential circuit design using FSM(mealy) |
 | 4 | Counters | Verilog implementation of counter circuits |
 | 5 | Registers | Sequential register-based digital circuits |
-| 6 | MUX-Based Barrel Shifter | Logical right-shift operation using multiplexers |
+| 6 | MUX-Based Barrel Shifter | Bidirectional Logical right-shift operation using multiplexers |
 
 ## Repository Structure
 
